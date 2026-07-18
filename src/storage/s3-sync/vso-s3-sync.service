@@ -1,0 +1,8 @@
+[Unit]
+Description=VSO S3 sync: compress FITS files and upload NAS archive
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/vso-s3-sync/vso-s3-sync.sh
+StandardOutput=journal
+StandardError=journal
