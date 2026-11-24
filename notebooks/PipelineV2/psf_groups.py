@@ -186,7 +186,7 @@ def recover_group_psf(
     return psf_data, sky
 
 
-def fit_group_psf(image, sky, positions, stars, psf_data):
+def fit_group_psf(image, sky, positions, stars, psf_data, error=None):
     init_params = Table(
         {
             "x_init": positions[:, 0],
@@ -205,7 +205,7 @@ def fit_group_psf(image, sky, positions, stars, psf_data):
         fitter_maxiters=500,
     )
     fit_data = image - sky
-    fit_results = photometry(fit_data, init_params=init_params)
+    fit_results = photometry(fit_data, error=error, init_params=init_params)
     return photometry, fit_data, fit_results
 
 
