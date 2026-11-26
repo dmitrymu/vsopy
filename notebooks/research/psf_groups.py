@@ -155,7 +155,7 @@ def recover_group_psf(
     source_positions,
     peak_amplitudes,
     psf_size=(63, 63),
-    regularization_fraction=1e-3,
+    regularization_fraction=0
 ):
     sky = np.nanmedian(image)
     frequency_y = np.fft.fftfreq(image.shape[0])[:, np.newaxis]
