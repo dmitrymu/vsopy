@@ -6,8 +6,6 @@ uncertainties
 
 vsopy @git+https://github.com/dmitrymu/vsopy-pkg@dev
 
-imexam
-ginga
 PyWavelets
 
 # Jupyter notebooks and extensions
